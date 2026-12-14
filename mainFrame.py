@@ -1,3 +1,5 @@
+# mainFrame.py
+# Danelingo - CIS 117 Final Project
 # This file builds the window for the app with tkinter, and it's the file I run to
 # start the app. It uses the functions in Gemini.py to get the words and the quiz, and
 # the functions in database.py to save and load the results.
