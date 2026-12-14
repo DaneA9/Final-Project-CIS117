@@ -1,5 +1,3 @@
-# database.py
-# Danelingo - CIS 117 Final Project
 # This file saves and loads the quiz results with SQLite. Every time someone finishes
 # a quiz, the language, topic, vocabulary words, and score are saved as one row in the
 # Results table, so they can go back and look at how they did later.
