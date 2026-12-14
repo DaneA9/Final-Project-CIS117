@@ -1,5 +1,4 @@
-# Gemini.py
-# Danelingo - CIS 117 Final Project
+# Danelingo 
 # This file has all the functions that talk to the Gemini API. It connects to Gemini
 # with my API key, asks it for vocabulary words and quiz questions, and turns the
 # text it sends back into lists and dictionaries so the rest of the app can use them.
